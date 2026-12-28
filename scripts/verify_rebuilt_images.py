@@ -1988,7 +1988,7 @@ def verify_declarative_extract_profile(cfg: dict, product_out: Path) -> dict:
     overlay_dev_dir = ROOT / "src_overlay" / "Platforms" / cfg["package"] / "Device" / cfg["device"]
     if (overlay_dev_dir / "Binaries").exists():
         print(
-            f"[wip] {cfg['device"]}: Binaries/ tracked in-repo instead of a private seed bundle; "
+            f"[wip] {cfg['device']}: Binaries/ tracked in-repo instead of a private seed bundle; "
             "porting branch only."
         )
     rel_dtb = extract_dxe.resolve_intermediate_dtb_relpath(cfg)
