@@ -47,7 +47,7 @@
     "vendor_boot_sha256": "d3acdbbb5f9ea94dfc9d105520ecfdb4a2379be37c9cdbbf72592ec281328884",
     "android_dtb_model": "nubia NX769J",
     "android_dtb_sha256": null,
-    "expected_raw_files_count": null,
+    "expected_raw_files_count": 50,
     "dxe_guids": {},
     "patched_dxe_sha256": {}
   },
