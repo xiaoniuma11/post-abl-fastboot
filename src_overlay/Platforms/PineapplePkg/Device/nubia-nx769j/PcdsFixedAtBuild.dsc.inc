@@ -1,33 +1,33 @@
 [PcdsFixedAtBuild.common]
-  gArmTokenSpaceGuid.PcdSystemMemorySize|0x300000000        # 12GB Size (SM8650P_12+256_22)
+  gArmTokenSpaceGuid.PcdSystemMemorySize|0x300000000        # 12 GiB (MemTotal 11543756 kB on NX769J)
 
-  # BOE NT36536E 3840x2560 Dual-DSI Display
-  gAndromedaPkgTokenSpaceGuid.PcdMipiFrameBufferWidth|3840
-  gAndromedaPkgTokenSpaceGuid.PcdMipiFrameBufferHeight|2560
+  # BOE BF068 / RM692H0 1116x2480 single-panel (DSC cmd), 60/90/120 Hz
+  gAndromedaPkgTokenSpaceGuid.PcdMipiFrameBufferWidth|1116
+  gAndromedaPkgTokenSpaceGuid.PcdMipiFrameBufferHeight|2480
 
-  # SMBIOS Info (Lenovo NX769JFU / nx769j)
-  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemBrand|"Lenovo"
-  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"NX769JFU"
-  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"Lenovo Legion Tab (NX769J)"
-  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemModel|"NX769JFU"
+  # SMBIOS Info (nubia NX769J / RedMagic 9 Pro)
+  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemBrand|"nubia"
+  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemRetailSku|"NX769J"
+  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemRetailModel|"RedMagic 9 Pro"
+  gAndromedaPkgTokenSpaceGuid.PcdSmbiosSystemModel|"NX769J"
   gAndromedaPkgTokenSpaceGuid.PcdSmbiosBoardModel|"nx769j"
 
   gAndromedaPkgTokenSpaceGuid.PcdABLProduct|"nx769j"
 
-  # Lenovo OEM platform capabilities (NX769JFU has oemowninfo + RPMB region + BoardIdDxe + UnlockSN + Wi-Fi-only)
-  gQcomTokenSpaceGuid.PcdOemLenovoHasOemOwnInfo|TRUE
-  gQcomTokenSpaceGuid.PcdOemLenovoHasRpmbRegion|TRUE
-  gQcomTokenSpaceGuid.PcdOemLenovoHasBoardIdDxe|TRUE
-  gQcomTokenSpaceGuid.PcdOemLenovoHasBlUnlockSn|TRUE
-  gQcomTokenSpaceGuid.PcdOemReportWifiOnlyNoImei|TRUE
+  # nubia OEM: no oemowninfo / RPMB region / BoardIdDxe / unlock SN / Wi-Fi-only flags
+  gQcomTokenSpaceGuid.PcdOemLenovoHasOemOwnInfo|FALSE
+  gQcomTokenSpaceGuid.PcdOemLenovoHasRpmbRegion|FALSE
+  gQcomTokenSpaceGuid.PcdOemLenovoHasBoardIdDxe|FALSE
+  gQcomTokenSpaceGuid.PcdOemLenovoHasBlUnlockSn|FALSE
+  gQcomTokenSpaceGuid.PcdOemReportWifiOnlyNoImei|FALSE
   gAndromedaPkgTokenSpaceGuid.PcdBootHwWdogGuard|FALSE
 
 [PcdsDynamicDefault.common]
-  gEfiMdeModulePkgTokenSpaceGuid.PcdVideoHorizontalResolution|3840
-  gEfiMdeModulePkgTokenSpaceGuid.PcdVideoVerticalResolution|2560
-  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupVideoHorizontalResolution|3840
-  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupVideoVerticalResolution|2560
-  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupConOutColumn|480  # 3840 / 8
-  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupConOutRow|134     # 2560 / 19
-  gEfiMdeModulePkgTokenSpaceGuid.PcdConOutColumn|480       # 3840 / 8
-  gEfiMdeModulePkgTokenSpaceGuid.PcdConOutRow|134          # 2560 / 19
+  gEfiMdeModulePkgTokenSpaceGuid.PcdVideoHorizontalResolution|1116
+  gEfiMdeModulePkgTokenSpaceGuid.PcdVideoVerticalResolution|2480
+  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupVideoHorizontalResolution|1116
+  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupVideoVerticalResolution|2480
+  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupConOutColumn|139   # 1116 / 8
+  gEfiMdeModulePkgTokenSpaceGuid.PcdSetupConOutRow|130      # 2480 / 19
+  gEfiMdeModulePkgTokenSpaceGuid.PcdConOutColumn|139
+  gEfiMdeModulePkgTokenSpaceGuid.PcdConOutRow|130
