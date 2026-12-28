@@ -12,7 +12,7 @@
   "package": "PineapplePkg",
   "platform_build_script": "Platforms/PineapplePkg/PlatformBuildNoSb.py",
   "fd_filename": "SM8650_EFI.fd",
-  "silicon_seed_from": "Silicon/QC/Sm8650/QcomPkg",
+  "silicon_seed_from": "Silicon/QC/Sm8850/QcomPkg",
   "extra_submodules": [],
   "bootshim": {
     "mode": "default",
