@@ -67,15 +67,7 @@
     "required_dxe_guids": {},
     "required_raw_files": [],
     "apriori_order": [],
-    "dxe_binary_patches": {
-      "SPMIDxe": [],
-      "PmicDxe": [],
-      "QcomChargerDxeLA": [],
-      "QcomWDogDxe": [],
-      "UFSDxe": [],
-      "UsbConfigDxe": [],
-      "ClockDxe": []
-    },
+    "dxe_binary_patches": {},
     "memory_map_checks": [
       {
         "name": "FD Reserved I",
