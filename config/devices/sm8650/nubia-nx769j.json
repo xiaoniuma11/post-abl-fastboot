@@ -1,0 +1,97 @@
+{
+  "soc": "sm8650",
+  "silicon": "Sm8650",
+  "device": "nubia-nx769j",
+  "product_tag": "NX769J",
+  "aliases": ["nx769j", "NX769J", "RedMagic 9 Pro", "nubia-nx769j"],
+  "package": "PineapplePkg",
+  "platform_build_script": "Platforms/PineapplePkg/PlatformBuildNoSb.py",
+  "fd_filename": "SM8650_EFI.fd",
+  "silicon_seed_from": "Silicon/QC/Sm8650/QcomPkg",
+  "extra_submodules": [],
+  "bootshim": {
+    "mode": "default",
+    "uefi_base": "0xA7000000",
+    "uefi_size": "0x00400000",
+    "custom_src": null
+  },
+  "bootimg": {
+    "header_version": 4,
+    "pagesize": 4096,
+    "os_version": "14.0.0",
+    "os_patch_level": "2026-02-01",
+    "payload_mode": "postbuild_bootpayload",
+    "append_dtb": null,
+    "output_image_name": "uefi_nx769j_nosb_v4.img",
+    "intermediate_fd_name": "SM8650_EFI_NX769J_NOSB.fd",
+    "intermediate_dtb": {
+      "src": "Platforms/PineapplePkg/Device/nubia-nx769j/DeviceTreeBlob/Android/android-nx769j.dtb",
+      "dst": "nx769j_sm8650_pineapple.dtb"
+    }
+  },
+  "oem_profile": {
+    "library": "null",
+    "has_oemowninfo": false,
+    "has_rpmb_region": false,
+    "has_boardid_dxe": false,
+    "has_bl_unlock_sn": false,
+    "wifi_only_no_imei": false,
+    "boot_hw_wdog_guard": false
+  },
+  "firmware_extract": {
+    "baseline_version": "ZUXOS_11.0.3_NX769J_16.0.2",
+    "seed_asset": "sm8650-nubia-nx769j.tar.xz",
+    "uefi_elf_sha256": "01d6ce1745f2a7b3bdd14189357c49b392b8bc204cad51dee07c9fe8fd5b03dd",
+    "vendor_boot_sha256": null,
+    "android_dtb_model": "nubia NX769J",
+    "android_dtb_sha256": null,
+    "expected_raw_files_count": null,
+    "dxe_guids": {},
+    "patched_dxe_sha256": {}
+  },
+  "verify": {
+    "expected_resolution": [1116, 2480],
+    "smbios_tokens": ["nubia", "NX769J"],
+    "abl_product": "nx769j",
+    "banner_model": "NX769J",
+    "local_extracted_dir": null,
+    "omitted_dxe_guids": [],
+    "required_dxe_guids": {},
+    "required_raw_files": [],
+    "apriori_order": [],
+    "dxe_binary_patches": {
+      "SPMIDxe": [],
+      "PmicDxe": [],
+      "QcomChargerDxeLA": [],
+      "QcomWDogDxe": [],
+      "UFSDxe": [],
+      "UsbConfigDxe": [],
+      "ClockDxe": []
+    },
+    "memory_map_checks": [
+      {"name": "FD Reserved I", "addr": "0xA7000000", "length": "0x00400000"}
+    ],
+    "sec_finder_token": "PineappleSecFinder",
+    "dload_cookie_addr": "0x01FD9000",
+    "check_bds_linuxloader_only": true,
+    "check_sec_finder_unit": true,
+    "check_gpt4_templates": true
+  },
+  "release": {
+    "include_gpt_tool": true,
+    "generate_update_json": false
+  },
+  "_porting_notes": {
+    "state": "wip：设备档案已建，PineapplePkg 平台包尚未生成，dxe_binary_patches / seeds 待从 9008 包与原厂 DXE 抽取后回填",
+    "measured": {
+      "uefi_partition": "uefi_a/uefi_b, 0x500000 = 5242880 B, ELF64 e_entry 0xA7000000, PT_LOAD filesz 0x2C2000",
+      "panel": "BOE BF068 / RMID RM692H0, 1116x2480, DSC cmd, 60/90/120 Hz, reset TLMM133, TE TLMM86",
+      "touch": "Goodix GT9916R brl-d, SPI 20MHz, IRQ TLMM162, RST TLMM161, IOVDD TLMM28",
+      "keys": "vol+ PM8550 GPIO6 (ActiveLow) / vol- PON RESIN bit1 / power PON KPDPWR bit0 / shoulders TLMM65+182 (ActiveHigh)",
+      "battery": "2S, voltage_max 8940 mV, design 6500 mAh, pmic_glink",
+      "uart": "GENI SE15 0x89C000, clock 7372800 Hz",
+      "dram": "12 GiB (MemTotal 11543756 kB)",
+      "platform_locks": "mu_aloha 14ef986 无 SM8650 平台包（Kailua=SM8550, Kaanapali=SM8850, Napali=SM8450），PineapplePkg 需按 PakalaPkg 复制改造"
+    }
+  }
+}
